@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap");
+@import "tailwindcss";
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family: "Source Sans Pro", sans-serif;
+  background-color: #f8f9fa ; 
+ font-size: 12px;
+  overflow: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 0 !important;
+  
+}
+
+ 
+
+
+ 
+
+ 
+ 
+ 
